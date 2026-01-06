@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "YasumiHouseV2",
+    "slug": "YasumiHouseV2",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "extra": {
+      "firebaseApiKey": "AIzaSyCcHi6TZ6x4MKPuRuC7ZDfWAEnKgPZ4NBY",
+      "firebaseAuthDomain": "yasumihousev2.firebaseapp.com",
+      "firebaseProjectId": "yasumihousev2",
+      "firebaseStorageBucket": "yasumihousev2.firebasestorage.app",
+      "firebaseMessagingSenderId": "207634094718",
+      "firebaseAppId": "1:207634094718:web:c9c9c5718b22ebb4c6962f"
+    },
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#121212"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#121212"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
